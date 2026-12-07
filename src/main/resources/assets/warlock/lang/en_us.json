@@ -2,8 +2,20 @@
   "itemGroup.warlock": "Warlock",
 
   "block.warlock.censer": "Censer",
+  "block.warlock.censer.empty": "This censer is empty.",
+  "block.warlock.censer.filled_with": "This censer is filled with %s.",
 
-  "item.warlock.incense_entreats_patron": "...this would surely entreat %s.",
+  "item.warlock.pact_blade": "Summoned %2$s",
+  "item.warlock.pact_blade_form.sword": "Sword",
+  "item.warlock.pact_blade_form.axe": "Axe",
+  "item.warlock.pact_blade_form.trident": "Trident",
+  "item.warlock.pact_blade_form.bow": "Bow",
+  "item.warlock.pact_blade_form.arrow": "Arrow",
+  "item.warlock.pact_blade_form.throwing_knife": "Throwing Knife",
+  "item.warlock.pact_blade_form.greatsword": "Greatsword",
+  "item.warlock.pact_blade_form.rapier": "Rapier",
+
+  "item.warlock.incense_entreats_patron": "...%s would surely be entreated by this.",
   "item.warlock.clerical_incense": "Clerical Incense",
   "item.warlock.clerical_incense.tooltip": "It's said that sleeping under this mixture's effects wards off night terrors.",
   "item.warlock.incense_eternal": "Timeless Incense",
@@ -17,7 +29,7 @@
   "item.warlock.incense_machine": "Mechanical Incense",
   "item.warlock.incense_machine.tooltip": "The more ecclesiastical engineers swear by blends like this...",
   "item.warlock.incense_masque": "Storytelling Incense",
-  "item.warlock.incense_masque.tooltip": "You witness in its grain, good tidings...",
+  "item.warlock.incense_masque.tooltip": "You witness in its grain, a troupe of masked performers...",
   "item.warlock.incense_revenant": "Deathly Incense",
   "item.warlock.incense_revenant.tooltip": "The stench of rot and decay clings to this mixture...",
   "item.warlock.incense_thing_outside": "Weird Incense",
@@ -29,5 +41,10 @@
   "item.warlock.incense_waves": "Watery Incense",
   "item.warlock.incense_waves.tooltip": "Smells of salt, fish, and the wide open sea...",
   "item.warlock.incense_wish": "Wishful Incense",
-  "item.warlock.incense_wish_tooltip": "They say the vessel one puts this fortunate mix in matters more than the mix itself..."
+  "item.warlock.incense_wish_tooltip": "They say the vessel one puts this fortunate mix in matters more than the mix itself...",
+
+  "patron.warlock.fiend": "The Fiend",
+
+  "spell.warlock.test.name": "Test Spell",
+  "spell.warlock.test.description": "Deals %1$s damage to target creature."
 }
